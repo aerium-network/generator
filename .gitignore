@@ -1,0 +1,11 @@
+**/node_modules
+**/build
+**/coverage
+**/.idea
+coverage
+.DS_Store
+test
+generated
+artifacts
+LLMLOG.MD
+openrpc.json
